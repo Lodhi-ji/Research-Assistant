@@ -1,0 +1,27 @@
+{
+  "setup": "LLM stubbed; 862 live postings; single uvicorn worker; MacBook (local)",
+  "5_concurrent": {
+    "requests": 1404,
+    "rps": 46.8,
+    "p50_ms": 105,
+    "p95_ms": 110,
+    "p99_ms": 215,
+    "error_rate": 0.0
+  },
+  "10_concurrent": {
+    "requests": 1391,
+    "rps": 46.4,
+    "p50_ms": 213,
+    "p95_ms": 233,
+    "p99_ms": 322,
+    "error_rate": 0.0
+  },
+  "20_concurrent": {
+    "requests": 1396,
+    "rps": 46.5,
+    "p50_ms": 427,
+    "p95_ms": 536,
+    "p99_ms": 540,
+    "error_rate": 0.0
+  }
+}

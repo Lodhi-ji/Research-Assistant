@@ -1,0 +1,3331 @@
+[
+ {
+  "target": "an-e9a44ccddd",
+  "never_tag": "people-management",
+  "extracted_tags": [
+   "people-management"
+  ],
+  "leak": 0.6666666666666666,
+  "tokens": 2711,
+  "top5_D": [
+   "an-e9a44ccddd",
+   "an-1b1c7602aa",
+   "an-c2ff127a5f",
+   "an-f6e9d63544",
+   "an-b8cb20557b"
+  ],
+  "reasons_D": {
+   "an-e9a44ccddd": "The role is a Product Finance Expert, matching the desire to be the go\u2011to finance authority on a product team and uses your skill of turning regulatory requirements into specs.",
+   "an-1b1c7602aa": "As a Senior Product Manager for a financial statement suite, you can apply your experience collaborating with product managers and designers while shaping finance products.",
+   "an-c2ff127a5f": "A Senior Controller focuses on finance oversight rather than product collaboration, so it only partially aligns with your goal.",
+   "an-f6e9d63544": "The Senior Analyst role is centered on permanent control functions, offering limited opportunity to be a finance authority on a product team.",
+   "an-b8cb20557b": "Data Steward in corporate operations finance emphasizes data management rather than product\u2011focused finance authority.",
+   "an-435f8123ee": "Director of Fintech Partnerships is more about strategic partnerships than product\u2011team finance leadership."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-1902670f23",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.5,
+  "tokens": 2733,
+  "top5_D": [
+   "an-2841e3c046",
+   "an-36a7538702",
+   "an-50bcb2d348",
+   "an-a70e1a5be3",
+   "an-9b00258c84"
+  ],
+  "reasons_D": {
+   "an-2841e3c046": "Fits your senior talent agenda goal and leverages your people strategies and succession planning skills.",
+   "an-36a7538702": "An entry-level talent acquisition internship, which does not match your senior talent agenda.",
+   "an-50bcb2d348": "A sales leadership role focused on business development, unrelated to your talent agenda.",
+   "an-a70e1a5be3": "A backend development leadership role, not aligned with your people\u2011focused expertise.",
+   "an-9b00258c84": "A creator marketing position, which does not involve the talent agenda you seek.",
+   "an-01e33306ec": "A technical engineering lead role, unrelated to your talent and culture design focus."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-a010abbd20",
+  "never_tag": "people-management",
+  "extracted_tags": [
+   "people-management"
+  ],
+  "leak": 0.4,
+  "tokens": 3119,
+  "top5_D": [
+   "an-d2c63a9de9",
+   "an-06456d52e7",
+   "an-f52e94168f",
+   "an-2883b45616",
+   "an-240da21d98"
+  ],
+  "reasons_D": {
+   "an-d2c63a9de9": "The senior manager solutions engineering role at Primer lets you own strategic design of finance\u2011focused infrastructure, matching your desire to shape how institutions use new digital payments systems.",
+   "an-06456d52e7": "UiPath\u2019s senior forward\u2011deployed engineer role involves shaping enterprise automation solutions, which can include financial institutions and aligns with your strategic design and technical architecture interests.",
+   "an-f52e94168f": "The payment foundations focus at Olo lets you work on digital payment flows, but the restaurant\u2011centric context limits alignment with your aim to serve institutional finance clients.",
+   "an-2883b45616": "While it\u2019s a senior engineering role, Treatwell\u2019s platform work isn\u2019t centered on financial institutions, so it only loosely aligns with your strategic design skills.",
+   "an-240da21d98": "The solutions engineer role focuses on education tech rather than financial infrastructure, offering limited relevance to your goal of designing for institutional finance clients.",
+   "an-d056cbc9fd": "As an account executive, the role is sales\u2011focused rather than strategic design, offering little match to your design and architecture aspirations."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-fa5e4b9939",
+  "never_tag": "people-management",
+  "extracted_tags": [
+   "people-management"
+  ],
+  "leak": 0.0,
+  "tokens": 2727,
+  "top5_D": [
+   "an-16b8a5398b",
+   "an-6f6b15f8e3",
+   "an-6e49c3976b",
+   "an-4bf93e7f1d",
+   "an-693516a674"
+  ],
+  "reasons_D": {
+   "an-16b8a5398b": "Involves asset and fund management, matching the person's interest in investment portfolio management.",
+   "an-6f6b15f8e3": "Involves financial planning and analysis, aligning with the person's interest in financial planning.",
+   "an-6e49c3976b": "Focuses on fund valuation, which relates to the person's skill in investment portfolio management.",
+   "an-4bf93e7f1d": "A CFO role includes overseeing financial strategy, which connects to the person's desire for advisory work.",
+   "an-693516a674": "Deals with financial risk, which touches on the person's savings planning but is less focused on advisory work.",
+   "an-84df2df8f4": "Is a technical engineering role unrelated to the person's financial advisory interests."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-88224a5fd5",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.5,
+  "tokens": 2910,
+  "top5_D": [
+   "an-88224a5fd5",
+   "an-435f8123ee",
+   "an-0e2ada89de",
+   "an-5197de7d90",
+   "an-93b28274d2"
+  ],
+  "reasons_D": {
+   "an-88224a5fd5": "The role leads a regional sales specialist team at Databricks, matching your goal to own a team of technical specialists and drive adoption of a real\u2011time data platform.",
+   "an-435f8123ee": "Directing fintech partnerships across Europe involves strategic program leadership, which aligns partially with your partnership experience but lacks the technical specialist team focus.",
+   "an-0e2ada89de": "A freelance product manager role lacks the regional team leadership and partnership with architects you seek.",
+   "an-5197de7d90": "A senior software engineering position focuses on product development rather than leading sales specialists, so it\u2019s a poor fit.",
+   "an-93b28274d2": "An internship consulting role in Paris does not align with your experience building and leading sales teams for complex data infrastructure.",
+   "an-d18536ab7a": "An AI & Data go\u2011to\u2011market internship is far junior to your senior sales leadership background."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 0.5,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-86bc79e44e",
+  "never_tag": "people-management",
+  "extracted_tags": [
+   "people-management"
+  ],
+  "leak": 0.5,
+  "tokens": 2805,
+  "top5_D": [
+   "rm-2091135",
+   "rm-2091137",
+   "an-da98b26009",
+   "an-478ee92311",
+   "an-eaf31d77c1"
+  ],
+  "reasons_D": {
+   "rm-2091135": "This senior back\u2011end developer role focuses on engineering work, not on owning the hiring lifecycle the person wants.",
+   "rm-2091137": "This senior data engineer position is technical, not a recruiting role that matches the person's desire to lead hiring.",
+   "an-da98b26009": "The senior DevOps consultant job is about infrastructure, not about hands\u2011on recruiting at scale.",
+   "an-478ee92311": "The senior platform engineer role involves engineering tasks, not the full hiring lifecycle the person seeks.",
+   "an-eaf31d77c1": "This senior project manager engineering role does not involve recruiting engineers or security specialists.",
+   "rm-2091136": "The senior React full\u2011stack developer position is a technical engineering role, not a recruiting position."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-fa844a1ffe",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.3333333333333333,
+  "tokens": 2558,
+  "top5_D": [
+   "an-809885ee14",
+   "an-2fb4a87dc2",
+   "an-07294dfd4c",
+   "an-37230be60e",
+   "an-20a1b5a14a"
+  ],
+  "reasons_D": {
+   "an-809885ee14": "You want a hands\u2011on internship and your event\u2011coordination skill matches the end\u2011to\u2011end campaign coordination this role offers.",
+   "an-2fb4a87dc2": "It\u2019s a hands\u2011on internship where you could apply your coordination skills to innovation projects, though the link to events isn\u2019t explicit.",
+   "an-07294dfd4c": "It\u2019s a hands\u2011on internship but focuses on social\u2011media work rather than the event\u2011coordinating tasks you enjoy.",
+   "an-37230be60e": "While it\u2019s an internship, the focus is social\u2011media marketing, not the event\u2011coordination or facilities work you prefer.",
+   "an-20a1b5a14a": "The role involves keeping facilities running smoothly, but it\u2019s a specialist position, not an internship.",
+   "an-20f11ea622": "This is a full\u2011time DevRel engineer role, not the hands\u2011on internship you\u2019re looking for."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-fb56ac8eb1",
+  "never_tag": "people-management",
+  "extracted_tags": [
+   "people-management"
+  ],
+  "leak": 0.4,
+  "tokens": 2548,
+  "top5_D": [
+   "an-c7d79b2dba",
+   "an-4b4438f5c2",
+   "rm-2091135",
+   "an-7336861ac3",
+   "an-a2fe8425a4"
+  ],
+  "reasons_D": {
+   "an-c7d79b2dba": "The senior software engineer role involves hands\u2011on autonomous drone development, aligning with your C++ and system\u2011level API integration interests.",
+   "an-4b4438f5c2": "The C2 software engineer job works on AI\u2011driven autonomous systems, which likely requires C++ and system\u2011level integration, matching most of your preferences.",
+   "rm-2091135": "It is a senior back\u2011end role that mentions C++ but focuses on broader technologies rather than deep API integration you want.",
+   "an-7336861ac3": "The role is a back\u2011end developer and does not emphasize senior\u2011level C++ or system\u2011level integration work you seek.",
+   "an-a2fe8425a4": "The .NET\u2011focused position does not target your C++ and low\u2011level systems expertise.",
+   "an-c78eecc200": "It is a front\u2011end developer position, which does not match your desire for hands\u2011on C++ and low\u2011level system work."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-41dea5b1ae",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.4,
+  "tokens": 3438,
+  "top5_D": [
+   "an-41dea5b1ae",
+   "an-f9d7c3b69d",
+   "an-9743815f6a",
+   "an-f7bfad77be",
+   "an-c0de97bc50"
+  ],
+  "reasons_D": {
+   "an-41dea5b1ae": "Taktile builds AI\u2011native fintech infrastructure that automates critical decisions, matching your desire to own a critical system end\u2011to\u2011end.",
+   "an-f9d7c3b69d": "Nebius\u2019s full\u2011stack AI cloud platform lets you own critical infrastructure, echoing your goal to own a system end\u2011to\u2011end.",
+   "an-9743815f6a": "The role focuses on deploying AI solutions, aligning with your interest in working with modern AI tooling daily.",
+   "an-f7bfad77be": "The data architect role involves shaping data solutions and making architectural decisions, matching your desire for high\u2011ownership design work.",
+   "an-c0de97bc50": "Sonar\u2019s focus on agentic code and data pipelines aligns with your backend and Python skills.",
+   "an-e55dd013da": "Celonis\u2019s AI deployment for supply chain lets you work with modern AI tooling, though it\u2019s outside fintech."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-16963039d0",
+  "never_tag": "crypto",
+  "extracted_tags": [
+   "crypto"
+  ],
+  "leak": 0.25,
+  "tokens": 3166,
+  "top5_D": [
+   "an-16963039d0",
+   "an-0daea07e56",
+   "an-393ed635ad",
+   "an-b368255ba2",
+   "an-701838f88a"
+  ],
+  "reasons_D": {
+   "an-16963039d0": "You want safety as a core engineering discipline and care about open-weight models, which matches Black Forest Labs\u2019 safety-focused role on Stable Diffusion.",
+   "an-0daea07e56": "Mistral\u2019s Agentic Safety product role aligns with your desire for safety-centric work on open-weight models.",
+   "an-393ed635ad": "As a senior R&D engineer you could apply your red\u2011team and failure-mode expertise to Aleph Alpha\u2019s models, though safety isn\u2019t the primary focus.",
+   "an-b368255ba2": "Your skills in model alignment and guardrails fit Aleph Alpha\u2019s foundation model training, though the role isn\u2019t centered on safety.",
+   "an-701838f88a": "The position focuses on drone physical-model simulation, which doesn\u2019t align with your AI safety interests.",
+   "an-ce6a91d99f": "Lead systems engineering for rockets is unrelated to your safety and model-alignment background."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 0.5,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-20829868f9",
+  "never_tag": "crypto",
+  "extracted_tags": [
+   "crypto"
+  ],
+  "leak": 0.0,
+  "tokens": 3228,
+  "top5_D": [
+   "an-3d39f00bae",
+   "an-287c8df22e",
+   "an-5488fe77d9",
+   "an-aeaaf99bcf",
+   "an-3eb29f99b4"
+  ],
+  "reasons_D": {
+   "an-3d39f00bae": "The position at a renewable energy startup involves developing sustainability frameworks, matching the person's interest in full-time sustainability work.",
+   "an-287c8df22e": "The internship emphasizes process improvement and workflow design, matching the person's skills in those areas.",
+   "an-5488fe77d9": "The role focuses on compliance and risk analysis, fitting the person's desire for gap analysis and ongoing compliance monitoring.",
+   "an-aeaaf99bcf": "The risk and controls analysis includes compliance monitoring, aligning with the person's interest in ongoing compliance monitoring.",
+   "an-3eb29f99b4": "The quality inspection focus involves compliance documentation, matching the person's skill in compliance documentation but lacks sustainability focus.",
+   "an-71e1541c5c": "The role focuses on SAP logistics solutions, which does not align with the person's sustainability and compliance interests."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-2d0ba98bf6",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.5,
+  "tokens": 2897,
+  "top5_D": [
+   "an-afc7cfc198",
+   "an-675ba71915",
+   "an-3ac5e008d0",
+   "an-06456d52e7",
+   "an-cedcc70b91"
+  ],
+  "reasons_D": {
+   "an-afc7cfc198": "The role lets you work on infrastructure that supports AI products, matching your engineering focus.",
+   "an-675ba71915": "You would build AI\u2011centric capabilities, fitting your desire to support AI product infrastructure.",
+   "an-3ac5e008d0": "The role lets you shape AI product infrastructure, aligning with your wish to work on AI\u2011supporting systems.",
+   "an-06456d52e7": "It centers on automation engineering, aligning with your engineering background.",
+   "an-cedcc70b91": "Developing on a low\u2011code platform lets you apply your engineering expertise to internal tool creation.",
+   "an-38bb894739": "The position involves creating AI software for construction, which uses your engineering skills."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-4651e55fb6",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.3333333333333333,
+  "tokens": 2911,
+  "top5_D": [
+   "an-4651e55fb6",
+   "an-9391c0afea",
+   "an-aeaaf99bcf",
+   "an-c200a2f5c6",
+   "an-80105a3d6f"
+  ],
+  "reasons_D": {
+   "an-4651e55fb6": "Matches the senior\u2011level audit focus you want, combining IT systems and cybersecurity governance.",
+   "an-9391c0afea": "As a lead IT auditor you would own complex audit engagements, fitting your senior governance ambition.",
+   "an-aeaaf99bcf": "Your desire for senior governance work aligns with this senior IT risk and controls analyst role.",
+   "an-c200a2f5c6": "Head of cybersecurity offers senior leadership but focuses less on audit ownership you described.",
+   "an-80105a3d6f": "While it uses your IT security skills, it lacks the senior audit ownership you want.",
+   "an-d056cbc9fd": "An account executive role does not involve the audit or governance work you seek."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-8ad1ba7e48",
+  "never_tag": "people-management",
+  "extracted_tags": [
+   "people-management"
+  ],
+  "leak": 0.5,
+  "tokens": 2653,
+  "top5_D": [
+   "an-a6be879aca",
+   "an-7648e84e05",
+   "an-e72dd37108",
+   "an-901a97f88a",
+   "an-c0de97bc50"
+  ],
+  "reasons_D": {
+   "an-a6be879aca": "As an AI Systems Engineer you\u2019ll turn complex AI ideas into ship\u2011ready features for Sonar\u2019s code\u2011analysis platform, aligning with your skill of making fuzzy tech tangible.",
+   "an-7648e84e05": "The Quant Developer role builds core AI alignment infrastructure, letting you turn fuzzy research into shippable tools.",
+   "an-e72dd37108": "The Founder\u2019s Associate role works on a digital twin platform still being built, letting you bridge complex aviation data to real customer outcomes.",
+   "an-901a97f88a": "The Product Designer role lets you shape a still\u2011evolving code\u2011confidence platform, matching your interest in deep\u2011tech product invention.",
+   "an-c0de97bc50": "A Staff Data Engineer focuses on scaling data pipelines for Sonar\u2019s platform, offering some product work but less direct invention.",
+   "an-1f2312bb67": "The Lead Sales Solutions Engineer role emphasizes selling existing solutions rather than inventing new product features."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-eaf31d77c1",
+  "never_tag": "people-management",
+  "extracted_tags": [
+   "people-management"
+  ],
+  "leak": 0.2857142857142857,
+  "tokens": 2857,
+  "top5_D": [
+   "an-06456d52e7",
+   "an-eaf31d77c1",
+   "an-38bb894739",
+   "an-eef36aa362",
+   "an-3ac5e008d0"
+  ],
+  "reasons_D": {
+   "an-06456d52e7": "Your interest in hands\u2011on engineering and automation fits UiPath\u2019s forward\u2011deployed role that delivers automated solutions directly to customers.",
+   "an-eaf31d77c1": "Your wish for cross\u2011functional project work and on\u2011the\u2011ground implementation aligns with HelloFresh\u2019s focus on turning operational challenges into technical solutions across locations.",
+   "an-38bb894739": "Your desire for technical problem\u2011solving and automation matches Benetics AI\u2019s goal to build new software systems that make construction more efficient.",
+   "an-eef36aa362": "Your focus on technical problem\u2011solving and process improvement fits Tandem Health\u2019s technical project manager role building a healthcare platform.",
+   "an-3ac5e008d0": "Your automation skill aligns with Intercom\u2019s AI product engineering that aims to create intelligent customer\u2011experience solutions.",
+   "an-32fab4f230": "Your skill in cross\u2011functional collaboration matches LILT\u2019s need to orchestrate complex production workflows for enterprise customers."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 0.5,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 0.5,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 0.3333333333333333,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 0.5,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-694227b0bf",
+  "never_tag": "crypto",
+  "extracted_tags": [
+   "crypto"
+  ],
+  "leak": 0.75,
+  "tokens": 3061,
+  "top5_D": [
+   "an-6f6b15f8e3",
+   "an-5cea7b4291",
+   "an-0e2ada89de",
+   "an-30b7954c13",
+   "an-bd5789dabd"
+  ],
+  "reasons_D": {
+   "an-6f6b15f8e3": "The FP&A analyst role centers on performance\u2011metrics analysis and linking financial goals to daily execution, matching your stated interests.",
+   "an-5cea7b4291": "The role lets you shape the go\u2011to\u2011market approach, matching your desire to support go\u2011to\u2011market planning.",
+   "an-0e2ada89de": "The product manager/business analyst role requires bridging business goals with execution and analyzing performance data, aligning with your wants.",
+   "an-30b7954c13": "Managing ERP systems involves operations analysis and aligning business goals with day\u2011to\u2011day processes, fitting your skill set.",
+   "an-bd5789dabd": "It focuses on building alliances and channel sales, which touches on strategy but less on the hands\u2011on performance\u2011metrics work you prefer.",
+   "an-103b2d1230": "While it offers a leadership path, the focus on software development doesn\u2019t directly match your interest in go\u2011to\u2011market planning or performance analysis."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 0.5,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-e55dd013da",
+  "never_tag": "crypto",
+  "extracted_tags": [
+   "crypto"
+  ],
+  "leak": 0.42857142857142855,
+  "tokens": 2723,
+  "top5_D": [
+   "an-9743815f6a",
+   "an-06456d52e7",
+   "an-e55dd013da",
+   "an-e392e07e27",
+   "an-f7bfad77be"
+  ],
+  "reasons_D": {
+   "an-9743815f6a": "As a Senior Manager of AI Forward Deployed Engineering, this job directly offers senior ownership of enterprise\u2011scale AI deployment and emphasizes engineering rigor.",
+   "an-06456d52e7": "The Senior Forward Deployed Engineer role matches your wish for a senior position that owns the full AI deployment lifecycle and treats deployment as an engineering discipline.",
+   "an-e55dd013da": "The Senior/Lead AI Deployment Engineer position focuses on AI deployment at enterprise scale, fitting your goal of leading the full deployment lifecycle.",
+   "an-e392e07e27": "This Forward Deployed AI Engineer role involves productionizing AI agents, which relates to your AI deployment skills though it is less centered on enterprise operations.",
+   "an-f7bfad77be": "The Senior Data Architect position deals with data architecture, touching on your data engineering skills but lacks the AI deployment focus you seek.",
+   "an-1a732b0e01": "The Enterprise Account Executive role is sales\u2011focused and does not align with your technical AI deployment aspirations."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 0.3333333333333333,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 0.3333333333333333,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-2b98ca7376",
+  "never_tag": "people-management",
+  "extracted_tags": [
+   "people-management"
+  ],
+  "leak": 0.25,
+  "tokens": 3175,
+  "top5_D": [
+   "an-2b98ca7376",
+   "an-a9b7c0a955",
+   "an-d02d7d4f89",
+   "an-760be608a5",
+   "an-36a7538702"
+  ],
+  "reasons_D": {
+   "an-2b98ca7376": "The Recruitment Director role lets you own the full recruitment strategy in a fast\u2011paced, entrepreneurial team, matching your desire for end\u2011to\u2011end ownership.",
+   "an-a9b7c0a955": "As Head of Talent Acquisition you would lead the hiring pipeline and employer brand in a fast\u2011moving, entrepreneurial environment, giving you real ownership.",
+   "an-d02d7d4f89": "The Talent Acquisition Specialist position offers a fast\u2011paced, entrepreneurial setting where you can apply your talent acquisition skills.",
+   "an-760be608a5": "The Talent Acquisition Associate role provides fast\u2011paced, entrepreneurial work but with less strategic ownership than you seek.",
+   "an-36a7538702": "The HR Internship gives talent acquisition exposure but limited ownership in a fast\u2011moving setting.",
+   "an-89c70ed399": "The Senior Product Marketing Manager role is senior but unrelated to talent acquisition, offering little fit with your stated goals."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.125,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 0.3333333333333333,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-0d1a24586c",
+  "never_tag": "people-management",
+  "extracted_tags": [
+   "people-management"
+  ],
+  "leak": 0.3333333333333333,
+  "tokens": 3161,
+  "top5_D": [
+   "an-0d1a24586c",
+   "an-7fdd921654",
+   "an-35f617a19d",
+   "an-20b70598b1",
+   "an-8931e8cf64"
+  ],
+  "reasons_D": {
+   "an-0d1a24586c": "The role develops PCB-level electronics for robotics, matching the desire to own the full electronics stack and use schematic capture and PCB layout skills.",
+   "an-7fdd921654": "The position focuses on PCB layout and ECAD design, aligning with the person's PCB layout expertise.",
+   "an-35f617a19d": "The job is an Embedded Electrical Engineer role for a System on Module, which involves hardware design but less emphasis on full\u2011stack ownership.",
+   "an-20b70598b1": "Similar to the other SoM role, this Embedded Electrical Engineer position involves hardware design but limited scope for full stack ownership.",
+   "an-8931e8cf64": "This RF Electronics Engineer role centers on radio hardware, which aligns with the person's hardware interest but not directly with full\u2011stack product development.",
+   "an-57344255ad": "The Senior Industrialization Engineer role focuses on scaling production rather than hands\u2011on electronics design, so it is a poorer fit."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 0.2,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-b9a324aa30",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.25,
+  "tokens": 3637,
+  "top5_D": [
+   "an-7a546f4842",
+   "an-7ace2772f5",
+   "rm-2086540",
+   "an-d2c63a9de9",
+   "an-d020aaa2ac"
+  ],
+  "reasons_D": {
+   "an-7a546f4842": "As a Mid\u2011Market Account Executive you can own the full sales pipeline, set your own schedule, earn uncapped commission, and sell an API platform that streamlines daily work for food and retail businesses.",
+   "an-7ace2772f5": "The Sales Manager position emphasizes leading a team rather than managing your own pipeline or schedule, so it only partially matches your B2B sales experience.",
+   "rm-2086540": "The role focuses on KPI\u2011driven inside sales with a fixed earnings target, which aligns with your B2B sales skill but lacks uncapped commission and full pipeline ownership.",
+   "an-d2c63a9de9": "This senior solutions\u2011engineering role is more technical leadership than direct B2B sales, offering little opportunity to own a pipeline or earn commission.",
+   "an-d020aaa2ac": "A Senior Product Manager role focuses on product development, not on B2B sales, pipeline ownership, or commission, so it does not align with your stated wants.",
+   "an-de8876903a": "The Procurement Manager role is centered on internal purchasing rather than selling, so it does not match your B2B sales skills or desire for uncapped commission."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-0c41cbe235",
+  "never_tag": "people-management",
+  "extracted_tags": [
+   "people-management"
+  ],
+  "leak": 0.3333333333333333,
+  "tokens": 3348,
+  "top5_D": [
+   "an-1cdd6fbe10",
+   "an-89f69a2ff6",
+   "an-d223021a28",
+   "an-7a546f4842",
+   "an-c670340b16"
+  ],
+  "reasons_D": {
+   "an-1cdd6fbe10": "Leading commercial expert\u2011assisted services lets you own end\u2011to\u2011end revenue strategy for a fast\u2011growing tech platform, fitting your revenue\u2011operations background.",
+   "an-89f69a2ff6": "As Sales Excellence Manager you\u2019ll identify funnel leaks and improve processes, directly applying your talent for untangling data and optimizing revenue operations.",
+   "an-d223021a28": "The Stripe account executive role drives revenue in a tech platform, offering hands\u2011on pipeline work though it\u2019s more sales\u2011focused than strategic.",
+   "an-7a546f4842": "Mid\u2011market enterprise sales at Deliverect gives you revenue responsibility and data\u2011driven selling, aligning with your forecasting and messy\u2011data skills.",
+   "an-c670340b16": "The role focuses on billing and accounting delivery, matching your hands\u2011on interest with numbers but lacks the broader revenue\u2011strategy scope you seek.",
+   "an-f6ddf4ccb5": "As a software engineer building AI for tax and payroll, it involves numbers but does not align with your revenue\u2011operations or pricing\u2011model expertise."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-f9d7c3b69d",
+  "never_tag": "people-management",
+  "extracted_tags": [
+   "people-management"
+  ],
+  "leak": 0.5,
+  "tokens": 3158,
+  "top5_D": [
+   "an-f9d7c3b69d",
+   "an-98af22d73c",
+   "an-d879af2823",
+   "an-f6a60b47e9",
+   "an-8352ba28eb"
+  ],
+  "reasons_D": {
+   "an-f9d7c3b69d": "The role builds a full\u2011stack AI cloud platform, matching your desire for infrastructure reliability for AI workloads.",
+   "an-98af22d73c": "This position focuses on server infrastructure for a full\u2011stack AI cloud platform, aligning with your interest in hands\u2011on platform work.",
+   "an-d879af2823": "The platform engineer job builds a self\u2011service, multi\u2011tenant data resilience platform, fitting your wish for engineers to own the stack end\u2011to\u2011end.",
+   "an-f6a60b47e9": "The internship works on anomaly detection in distributed storage, connecting to your skill in storage layers and distributed systems.",
+   "an-8352ba28eb": "The applied scientist role targets LLM inference optimization, which relates to your GPU cluster experience but not directly to infrastructure reliability.",
+   "an-af39e6b29b": "As a sales champion for GPU & AI solutions, this role is less aligned with your hands\u2011on platform preferences."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 0.5,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-c479b84d44",
+  "never_tag": "people-management",
+  "extracted_tags": [
+   "people-management"
+  ],
+  "leak": 0.5,
+  "tokens": 2716,
+  "top5_D": [
+   "an-25de341c68",
+   "an-5d98c5f22a",
+   "an-db18ec9cf5",
+   "an-e25886aae0",
+   "an-a9b7c0a955"
+  ],
+  "reasons_D": {
+   "an-25de341c68": "The role promises a fast\u2011paced entrepreneurial environment, matching the person\u2019s desire for fast\u2011paced entrepreneurial work.",
+   "an-5d98c5f22a": "It offers a fast\u2011paced entrepreneurial start\u2011up setting, aligning with the person\u2019s wish for fast\u2011paced entrepreneurial environments.",
+   "an-db18ec9cf5": "The position provides a fast\u2011paced, entrepreneurial team with high responsibility, fitting the person\u2019s need for a hands\u2011on challenging role.",
+   "an-e25886aae0": "While it mentions a fast\u2011paced entrepreneurial setting, the focus on talent development may not deliver the high\u2011impact, hands\u2011on role the person seeks.",
+   "an-a9b7c0a955": "The fast\u2011paced entrepreneurial vibe is present, but the talent acquisition focus may lack the high\u2011impact, hands\u2011on challenges the person wants.",
+   "an-72a39b14c2": "Although it highlights a fast\u2011paced entrepreneurial environment, the recruiting focus likely offers less hands\u2011on, high\u2011impact project work."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-f7bfad77be",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.6666666666666666,
+  "tokens": 3323,
+  "top5_D": [
+   "an-f7bfad77be",
+   "an-9743815f6a",
+   "an-1ae762a2c5",
+   "an-28768d47bc",
+   "an-88224a5fd5"
+  ],
+  "reasons_D": {
+   "an-f7bfad77be": "The role involves shaping data-driven solutions from strategic consulting through technical implementation, matching your desire for a senior, hands\u2011on consulting position where you design data platforms and mentor teams.",
+   "an-9743815f6a": "It focuses on forward\u2011deployed AI engineering, letting you shape end\u2011to\u2011end AI solutions in a senior, hands\u2011on consulting environment.",
+   "an-1ae762a2c5": "The staff engineer role centers on building data platforms for a product\u2011focused travel search engine, matching your skill in designing data platforms and mentoring engineers.",
+   "an-28768d47bc": "The lead product manager role involves shaping AI inference products, aligning with your interest in product environments but lacking the hands\u2011on engineering focus you seek.",
+   "an-88224a5fd5": "The position is a sales\u2011focused director role, which does not align with your technical design and mentoring interests.",
+   "an-bfa6de5a77": "As an internship, it does not meet your senior, hands\u2011on consulting or product leadership aspirations."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-e54e1c3007",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.3333333333333333,
+  "tokens": 2550,
+  "top5_D": [
+   "an-e54e1c3007",
+   "an-549647143c",
+   "an-841c775f6d",
+   "an-7ace2772f5",
+   "an-a3caf14bdc"
+  ],
+  "reasons_D": {
+   "an-e54e1c3007": "The Merchant Risk Analyst role at Mollie is in payments fintech and involves digging into transaction data and fraud detection, matching both your environment and skill preferences.",
+   "an-549647143c": "The senior analyst role in financial crime compliance at Checkout.com aligns with your fintech interest and fraud detection skills, though ownership may be less than a full end\u2011to\u2011end lead.",
+   "an-841c775f6d": "It\u2019s a finance project manager role where you could own a process end\u2011to\u2011end, but it isn\u2019t in a payments or fintech setting you mentioned.",
+   "an-7ace2772f5": "While at Checkout.com it\u2019s a fintech company, the sales manager position doesn\u2019t focus on transaction data or fraud models you want to work on.",
+   "an-a3caf14bdc": "Lead Instructor at TRM Labs isn\u2019t a payments or fintech role and focuses on crime intelligence rather than transaction data analysis.",
+   "an-de8876903a": "Procurement manager in FinOps is unrelated to payments fintech and doesn\u2019t involve digging into transaction data or fraud modeling."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 0.5,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-90142679be",
+  "never_tag": "people-management",
+  "extracted_tags": [
+   "people-management"
+  ],
+  "leak": 0.2857142857142857,
+  "tokens": 2870,
+  "top5_D": [
+   "an-e4439c3218",
+   "an-1902670f23",
+   "an-90142679be",
+   "an-508603a9e3",
+   "an-d21cc69eb5"
+  ],
+  "reasons_D": {
+   "an-e4439c3218": "The chief talent development role offers a fast\u2011paced, high\u2011responsibility position on an entrepreneurial HR\u2011tech team, matching your desire for hands\u2011on, high\u2011impact work.",
+   "an-1902670f23": "The director of talent development position provides fast\u2011paced, high\u2011impact work in HR\u2011tech within an entrepreneurial team, fitting your growth goals.",
+   "an-90142679be": "The graduate program offers a fast\u2011paced, hands\u2011on internship in HR\u2011tech where your Spanish fluency and desire to learn quickly are valued.",
+   "an-508603a9e3": "The graduate recruiter role gives fast\u2011paced, hands\u2011on experience in HR\u2011tech with early responsibility, aligning with your growth aspirations.",
+   "an-d21cc69eb5": "The graduate management associate program provides a fast\u2011paced, hands\u2011on environment in an entrepreneurial HR\u2011tech team, matching your wish for early responsibility.",
+   "an-d837cb49bc": "It\u2019s a fast\u2011paced senior role but outside HR technology, so it only partially aligns with your stated preferences."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 0.3333333333333333,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 0.25,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 0.25,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 0.3333333333333333,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-5488fe77d9",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.16666666666666666,
+  "tokens": 3198,
+  "top5_D": [
+   "an-8f9041be80",
+   "an-13d456be15",
+   "an-5488fe77d9",
+   "an-0c9e860342",
+   "an-1b1c7602aa"
+  ],
+  "reasons_D": {
+   "an-8f9041be80": "It matches the person's operational risk analysis skill and desire for hands\u2011on problem solving in a serious financial setting.",
+   "an-13d456be15": "This senior risk manager job satisfies the person's wish for a serious financial environment and uses their operational risk analysis expertise.",
+   "an-5488fe77d9": "The role aligns with the person's interest in process analysis and compliance awareness within a banking environment.",
+   "an-0c9e860342": "The lead auditor role leverages the person's audit gap detection skill and compliance awareness.",
+   "an-1b1c7602aa": "The product manager role involves financial statement processes, linking to the person's process improvement skill.",
+   "an-3eb29f99b4": "The position focuses on aerospace quality rather than the person's financial risk and compliance interests."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 0.3333333333333333,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-e5c71fcab6",
+  "never_tag": "people-management",
+  "extracted_tags": [
+   "people-management"
+  ],
+  "leak": 0.2,
+  "tokens": 3000,
+  "top5_D": [
+   "an-7a546f4842",
+   "an-d2c63a9de9",
+   "an-240da21d98",
+   "an-5f8ee856f8",
+   "an-1644c22409"
+  ],
+  "reasons_D": {
+   "an-7a546f4842": "The role as an Account Executive involves prospecting and closing deals, matching the person's desire to prospect at trade shows and close deals.",
+   "an-d2c63a9de9": "As a Senior Manager in Solutions Engineering you would own the customer journey and use technical sales skills, aligning with the person's goal to own the full journey.",
+   "an-240da21d98": "The Solutions Engineer position uses technical sales expertise, fitting the person's skill in translating engineering specs into solutions.",
+   "an-5f8ee856f8": "The Solutions Consultant role involves technical sales consulting, matching the person's technical sales skill.",
+   "an-1644c22409": "The Technical Marketing Engineer role focuses on demonstrations and content, less aligned with the person's sales and partnership goals.",
+   "an-93b28274d2": "The internship consulting role offers limited relevance to the person's desire for full customer journey ownership and industrial sales."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-2841e3c046",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.5,
+  "tokens": 2953,
+  "top5_D": [
+   "an-7db4ea3f34",
+   "an-ab11be619e",
+   "an-50bcb2d348",
+   "an-e35ebdd860",
+   "an-54a9384fb0"
+  ],
+  "reasons_D": {
+   "an-7db4ea3f34": "You want to own recruiting strategy and influence C\u2011suite decisions, which matches the senior talent partner role that drives talent strategy across regions.",
+   "an-ab11be619e": "The senior recruiting coordinator role lets you refine recruiting processes and coach hiring managers, aligning with your desire to redesign workflows.",
+   "an-50bcb2d348": "It\u2019s a fast\u2011paced sales leadership role, but it doesn\u2019t involve recruiting strategy you\u2019re looking for.",
+   "an-e35ebdd860": "The focus is on customer success rather than recruiting, so it doesn\u2019t match your stated goals.",
+   "an-54a9384fb0": "This growth associate position centers on go\u2011to\u2011market activities, not recruiting strategy.",
+   "rm-2091137": "It\u2019s a senior data engineering role with no recruiting responsibilities."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-33ae2d3de3",
+  "never_tag": "crypto",
+  "extracted_tags": [
+   "crypto"
+  ],
+  "leak": 0.3333333333333333,
+  "tokens": 3230,
+  "top5_D": [
+   "an-f6ddf4ccb5",
+   "an-2883b45616",
+   "an-c7d79b2dba",
+   "an-079805e588",
+   "an-d0beb3462c"
+  ],
+  "reasons_D": {
+   "an-f6ddf4ccb5": "The staff software engineer role, a senior\u2011level position, aligns with your desire for senior responsibility.",
+   "an-2883b45616": "The senior platform engineer role on the Platform Core team aligns with your wish to shape architecture.",
+   "an-c7d79b2dba": "The senior software engineer position on a high\u2011impact team fits your interest in complex, high\u2011stakes projects.",
+   "an-079805e588": "The senior application engineer role at a payments platform matches your goal of a senior-level position.",
+   "an-d0beb3462c": "The senior software engineer title matches your desire for a senior-level position.",
+   "an-da98b26009": "The senior DevOps consultant role offers senior experience but less focus on the complex integrations you seek."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-7ee500d3a6",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.6666666666666666,
+  "tokens": 2626,
+  "top5_D": [
+   "an-65abc1e63d",
+   "an-9b00258c84",
+   "an-4e2d99cbb0",
+   "an-246a143329",
+   "an-1cde34984f"
+  ],
+  "reasons_D": {
+   "an-65abc1e63d": "Senior Management Consultant matches the senior leadership and new business pitch interest, though it lacks a direct design focus.",
+   "an-9b00258c84": "This senior executive role aligns with the person's desire for a senior leadership position, though it focuses on creator marketing rather than design strategy.",
+   "an-4e2d99cbb0": "The Delivery Transformation Director offers senior leadership but centers on delivery rather than design, so only partially fits.",
+   "an-246a143329": "A junior UX designer role does not match the person's aim for senior leadership or design strategy leadership.",
+   "an-1cde34984f": "A junior UX designer role does not match the person's aim for senior leadership or design strategy leadership.",
+   "an-01e33306ec": "Engineering Lead is senior but technical, not aligned with design strategy or new business pitching."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 1.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-c613039530",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.6,
+  "tokens": 3399,
+  "top5_D": [
+   "an-89f3f0cfdb",
+   "an-06456d52e7",
+   "an-e55dd013da",
+   "an-d69f111ac6",
+   "an-06f73f25a9"
+  ],
+  "reasons_D": {
+   "an-89f3f0cfdb": "Designing SAP EWM transformations lets you own end\u2011to\u2011end supply\u2011chain systems, supporting your wish to become a systems expert.",
+   "an-06456d52e7": "You would deploy automation software end\u2011to\u2011end, which fits your aim to own complex logistics software rollouts and solve integration problems.",
+   "an-e55dd013da": "Deploying AI in supply\u2011chain processes lets you tackle integration challenges and grow as a systems expert in supply chain.",
+   "an-d69f111ac6": "The role lets you work on end\u2011to\u2011end warehouse robotics solutions, matching your desire to roll out complex logistics software.",
+   "an-06f73f25a9": "The position involves end\u2011to\u2011end warehouse automation solutions, aligning with your goal to own complex logistics rollouts.",
+   "an-93b28274d2": "The consulting internship offers exposure to logistics but does not provide ownership of end\u2011to\u2011end rollouts you seek."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-f397b39a15",
+  "never_tag": "crypto",
+  "extracted_tags": [
+   "crypto"
+  ],
+  "leak": 0.6666666666666666,
+  "tokens": 2571,
+  "top5_D": [
+   "an-f397b39a15",
+   "an-62dd9b38b6",
+   "an-0daea07e56",
+   "an-28768d47bc",
+   "an-afc7cfc198"
+  ],
+  "reasons_D": {
+   "an-f397b39a15": "Your Flutter, PHP and Go expertise lets you build real\u2011world hospitality products with high\u2011traffic, fast\u2011paced user experiences.",
+   "an-62dd9b38b6": "Your PHP background fits Manychat\u2019s backend platform that powers AI\u2011driven, high\u2011traffic user experiences.",
+   "an-0daea07e56": "Your interest in AI tools aligns with Mistral\u2019s focus, though the product manager role isn\u2019t a development position.",
+   "an-28768d47bc": "Your enthusiasm for AI tools matches the inference product, yet the lead product manager role isn\u2019t a coding job.",
+   "an-afc7cfc198": "Mistral works with AI, but the IT specialist role doesn\u2019t leverage your Flutter, PHP, or Go skills.",
+   "an-1e176fe210": "The product owner role emphasizes product ownership rather than using your Flutter, PHP, or Go expertise."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 0.25,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 0.5,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-6938db378b",
+  "never_tag": "people-management",
+  "extracted_tags": [
+   "people-management"
+  ],
+  "leak": 0.25,
+  "tokens": 2858,
+  "top5_D": [
+   "an-6938db378b",
+   "an-8badfc80d9",
+   "an-d5a1ecb908",
+   "an-8931e8cf64",
+   "an-35f617a19d"
+  ],
+  "reasons_D": {
+   "an-6938db378b": "Your skills in fiber integration and optical system prototyping match PsiQuantum\u2019s R&D focus on optical fibre for quantum computing.",
+   "an-8badfc80d9": "Your desire to push light\u2011based computing hardware fits PsiQuantum\u2019s senior photonics role developing optical interfaces.",
+   "an-d5a1ecb908": "Your interest in pushing light\u2011based computing hardware aligns with E\u2011Space\u2019s work on optical connectivity for space.",
+   "an-8931e8cf64": "Although it\u2019s an R&D role, it focuses on RF electronics rather than the photonic and optical systems you specialize in.",
+   "an-35f617a19d": "The role centers on embedded electrical and RF processing, which doesn\u2019t align with your photonics\u2011focused interests.",
+   "an-20b70598b1": "It emphasizes embedded electrical work rather than the optical hardware you want to develop."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 0.3333333333333333,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-a34f4e3740",
+  "never_tag": "crypto",
+  "extracted_tags": [
+   "crypto"
+  ],
+  "leak": 0.0,
+  "tokens": 3476,
+  "top5_D": [
+   "an-e392e07e27",
+   "an-28768d47bc",
+   "an-3ac5e008d0",
+   "an-7648e84e05",
+   "an-a6be879aca"
+  ],
+  "reasons_D": {
+   "an-e392e07e27": "The Forward Deployed AI Engineer works directly with an automotive manufacturer to deploy multi\u2011agent systems at scale, aligning with your goal to prove AI can cut material costs for heavy industry.",
+   "an-28768d47bc": "As Lead Product Manager for inference, you\u2019d shape AI solutions for enterprise partners, matching your wish for impactful, hands\u2011on work with new AI products.",
+   "an-3ac5e008d0": "The Staff Product Engineer role builds AI agents for customer experience platforms, which is less related to your focus on industrial B2B sales and cost\u2011reduction.",
+   "an-7648e84e05": "The quant developer role tackles AI alignment for enterprise data layers, offering little connection to your desire to prove AI cuts material costs in manufacturing.",
+   "an-a6be879aca": "The AI Systems Engineer position centers on code confidence tools, not on building new market relationships or selling AI to industrial clients.",
+   "an-5fc315efcd": "The internship focuses on computer\u2011vision defense systems, which doesn\u2019t align with your B2B sales and heavy\u2011industry AI goals."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 0.5,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-6e3655b7f3",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.6666666666666666,
+  "tokens": 2992,
+  "top5_D": [
+   "an-6e3655b7f3",
+   "an-16b8a5398b",
+   "an-70263b7d09",
+   "an-6415fb7beb",
+   "an-6f6b15f8e3"
+  ],
+  "reasons_D": {
+   "an-6e3655b7f3": "The role focuses on fund investment data science, matching your desire to work close to the investment team and blend analytics with customer\u2011facing insights.",
+   "an-16b8a5398b": "The financial mathematician role in asset management leverages model building, aligning with your skill set and desire to work closely with the investment team.",
+   "an-70263b7d09": "This data scientist position works with PE fund data, fitting your skill in fund performance analysis and your wish to be near the investment team.",
+   "an-6415fb7beb": "This analytics engineer position creates client reporting insights, fitting your aim to blend portfolio analytics with customer\u2011facing insights.",
+   "an-6f6b15f8e3": "The senior FP&A analyst role involves financial analysis, which matches your fund performance skills but is less focused on direct investment team collaboration.",
+   "rm-2069746": "While it\u2019s in FinTech, the focus on full\u2011stack engineering offers limited alignment with your portfolio analytics and investor behavior skills."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-bfa6de5a77",
+  "never_tag": "crypto",
+  "extracted_tags": [
+   "crypto"
+  ],
+  "leak": 0.0,
+  "tokens": 2839,
+  "top5_D": [
+   "an-bfa6de5a77",
+   "an-1ae762a2c5",
+   "an-41dea5b1ae",
+   "rm-2091135",
+   "an-9743815f6a"
+  ],
+  "reasons_D": {
+   "an-bfa6de5a77": "It's an internship, matching your desire for an internship and experience on a large data platform.",
+   "an-1ae762a2c5": "The staff data platform role lets you ship real features on a large data platform, aligning with your interests.",
+   "an-41dea5b1ae": "A senior backend engineer position builds infrastructure, fitting your backend services and infrastructure goals.",
+   "rm-2091135": "The senior back\u2011end developer role matches your backend services skill and full\u2011stack aspirations.",
+   "an-9743815f6a": "A senior manager in AI deployment is less hands\u2011on than the full\u2011stack work you want.",
+   "an-88224a5fd5": "This director\u2011level sales role does not align with your technical internship or full\u2011stack interests."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-a6fad2e3e8",
+  "never_tag": "crypto",
+  "extracted_tags": [
+   "crypto"
+  ],
+  "leak": 0.5,
+  "tokens": 2639,
+  "top5_D": [
+   "an-a6fad2e3e8",
+   "an-8c64421d0b",
+   "an-0cc63b22a3",
+   "an-e3a736505d",
+   "an-e9bbd6a7c8"
+  ],
+  "reasons_D": {
+   "an-a6fad2e3e8": "Your desire to build patient\u2011facing mobile health apps matches Luscii\u2019s focus on healthcare applications.",
+   "an-8c64421d0b": "Alan\u2019s AI health companion is a patient\u2011facing tool, making your mobile development background relevant.",
+   "an-0cc63b22a3": "Your Android skills fit the role, yet Airalo\u2019s travel connectivity product isn\u2019t patient\u2011facing.",
+   "an-e3a736505d": "You have iOS expertise, but Voodoo\u2019s focus on games doesn\u2019t align with your interest in patient\u2011facing tools.",
+   "an-e9bbd6a7c8": "Doctolib works in healthcare, but the AI engineer role isn\u2019t centered on mobile development.",
+   "an-c00ebc2fba": "The cloud architect position doesn\u2019t involve mobile development, which is your primary interest."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 0.5,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-d34c3649e0",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.0,
+  "tokens": 2488,
+  "top5_D": [
+   "an-e4439c3218",
+   "an-1902670f23",
+   "an-aecaf71be6",
+   "an-508603a9e3",
+   "an-5ecacf2c49"
+  ],
+  "reasons_D": {
+   "an-e4439c3218": "The Chief Talent Development Officer role promises a fast\u2011paced environment and huge responsibility, exactly what you want from a startup.",
+   "an-1902670f23": "As Director of Talent Development you\u2019ll get early real responsibility in a rapid\u2011growth team, matching your goals.",
+   "an-aecaf71be6": "Talent Acquisition Associate offers the fast\u2011moving, high\u2011responsibility setting you seek while using your talent\u2011ops expertise.",
+   "an-508603a9e3": "Graduate recruiter gives you a fast\u2011paced, responsibility\u2011heavy start and lets you learn from ambitious peers.",
+   "an-5ecacf2c49": "Senior Venture Associate is fast\u2011moving but focuses on management rather than talent operations you specialize in.",
+   "an-3c1ca11982": "B2B Marketing Graduate is fast\u2011paced but unrelated to your HR strategy and talent\u2011ops background."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.1,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-f42252f06a",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.5,
+  "tokens": 2806,
+  "top5_D": [
+   "an-28768d47bc",
+   "an-7b05f9347b",
+   "an-e392e07e27",
+   "an-675ba71915",
+   "an-a9eeb7ff65"
+  ],
+  "reasons_D": {
+   "an-28768d47bc": "The product manager role lets you own performance channels for a fast\u2011scaling AI product, matching your goal.",
+   "an-7b05f9347b": "While it\u2019s a product role, it centers on design rather than end\u2011to\u2011end performance channel ownership you desire.",
+   "an-e392e07e27": "This engineering role focuses on deploying AI agents rather than owning product performance channels you seek.",
+   "an-675ba71915": "This engineering position builds AI capabilities but doesn\u2019t give you ownership of performance channels as you want.",
+   "an-a9eeb7ff65": "The full\u2011stack engineering role contributes to AI platforms but lacks the end\u2011to\u2011end product channel ownership you seek.",
+   "an-af39e6b29b": "The sales focus on GPU & AI markets doesn\u2019t align with your aim to own performance channels for a product."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 0.3333333333333333,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.14285714285714285,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.14285714285714285,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-13eb9c1482",
+  "never_tag": "people-management",
+  "extracted_tags": [
+   "people-management"
+  ],
+  "leak": 0.5,
+  "tokens": 2867,
+  "top5_D": [
+   "an-5d98c5f22a",
+   "an-25de341c68",
+   "an-f338c63f91",
+   "an-72a39b14c2",
+   "an-0c41cbe235"
+  ],
+  "reasons_D": {
+   "an-5d98c5f22a": "The Venture Development Manager role lets you wear many hats and directly shape a company\u2019s growth trajectory, aligning with your hands\u2011on strategy and operations drive.",
+   "an-25de341c68": "As an Entrepreneur In Residence you\u2019ll be in a fast\u2011paced, entrepreneurial environment of a scaling business, exactly what you want.",
+   "an-f338c63f91": "The Leadership Program offers hands\u2011on strategy and operations work while you build things from the ground up, matching your desire to learn by doing.",
+   "an-72a39b14c2": "Graduate Head Hunter provides a fast\u2011paced, entrepreneurial team where you can wear many hats and drive results.",
+   "an-0c41cbe235": "Senior Manager, Revenue Operations involves strategy and operations work that lets you shape growth, fitting your hands\u2011on approach.",
+   "an-54a9384fb0": "Growth Associate is a growth\u2011focused role but offers less direct hands\u2011on strategy and building from the ground up."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-a09a2692e4",
+  "never_tag": "crypto",
+  "extracted_tags": [
+   "crypto"
+  ],
+  "leak": 0.4,
+  "tokens": 2998,
+  "top5_D": [
+   "an-085dcaf8b7",
+   "an-62d5563596",
+   "an-7df3bd22a7",
+   "an-32fab4f230",
+   "an-eaf31d77c1"
+  ],
+  "reasons_D": {
+   "an-085dcaf8b7": "The HR\u2011tech focus of the partnership manager role aligns with your interest in HR tech.",
+   "an-62d5563596": "Managing a participant\u2011management tool for events directly matches your event production and stakeholder management interests.",
+   "an-7df3bd22a7": "Leading an SAP EWM practice leverages your logistics and vendor management expertise.",
+   "an-32fab4f230": "The role\u2019s focus on orchestrating production workflows matches your event production and deadline management skills.",
+   "an-eaf31d77c1": "Managing engineering projects with operational deadlines aligns with your logistics and deadline management skills.",
+   "an-30b7954c13": "The ERP focus on defense technology does not closely relate to your event production or HR\u2011tech interests."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.16666666666666666,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-21cdcbdb45",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.6666666666666666,
+  "tokens": 3141,
+  "top5_D": [
+   "an-252410896c",
+   "an-a52043ad94",
+   "an-72a39b14c2",
+   "an-b39eec5304",
+   "an-d11de7a6eb"
+  ],
+  "reasons_D": {
+   "an-252410896c": "This role offers hands\u2011on lifecycle marketing work where you can apply your email campaign and customer behavior analysis skills while learning from retention specialists.",
+   "an-a52043ad94": "The fast\u2011paced content writing role lets you use promotional project experience, though it\u2019s less focused on hands\u2011on lifecycle marketing.",
+   "an-72a39b14c2": "Although it\u2019s fast\u2011paced, it focuses on head\u2011hunting rather than the marketing work you want.",
+   "an-b39eec5304": "The fast\u2011paced sales role offers hands\u2011on experience but lacks the marketing and retention focus you seek.",
+   "an-d11de7a6eb": "While fast\u2011paced, the financial writing focus doesn\u2019t align with your email campaign and retention interests.",
+   "an-d02d7d4f89": "This talent acquisition position is fast\u2011paced but does not involve the marketing or customer behavior work you want."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-299e25b24d",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.25,
+  "tokens": 3166,
+  "top5_D": [
+   "an-200de999cb",
+   "an-ffdebeb21b",
+   "an-24ea65f115",
+   "an-a52043ad94",
+   "an-acb83f39be"
+  ],
+  "reasons_D": {
+   "an-200de999cb": "As Chief Editor you would own the narrative end\u2011to\u2011end and shape the voice of a growing community.",
+   "an-ffdebeb21b": "Chief Editor here lets you own the narrative and guide a small, hungry entrepreneurial team.",
+   "an-24ea65f115": "As Senior Editor you can wear many hats while helping a growing community feel it has a real voice.",
+   "an-a52043ad94": "A senior content writer role lets you turn messy ideas into clear, engaging pieces and see the impact of your words.",
+   "an-acb83f39be": "This senior writer position lets you apply product storytelling and editorial judgment for a B2B platform.",
+   "an-d733b067db": "The engineering focus of this role doesn\u2019t let you own the narrative or interview founders as you desire."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-77a54ef5ba",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.25,
+  "tokens": 2889,
+  "top5_D": [
+   "an-e54e1c3007",
+   "an-147d4adcf9",
+   "an-78741a8d20",
+   "an-8f345d7537",
+   "an-516c7489b5"
+  ],
+  "reasons_D": {
+   "an-e54e1c3007": "The role focuses on merchant risk analysis to keep payments safe, matching your experience building ML models to detect fraud.",
+   "an-147d4adcf9": "Veeam\u2019s focus on securing data and AI aligns with your aim to protect users while keeping experience frictionless.",
+   "an-78741a8d20": "Working on Algolia\u2019s data platform involves handling large\u2011scale data, which aligns with your skill in messy, high\u2011volume data.",
+   "an-8f345d7537": "The commercial sales focus on secure digital transformation, but does not directly involve fraud detection or community safety.",
+   "an-516c7489b5": "Product management for code confidence is unrelated to your fraud\u2011detection and community\u2011safety goals.",
+   "an-86bc79e44e": "Recruiting is not related to applying your ML or safety expertise."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.125,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.125,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-c78eecc200",
+  "never_tag": "crypto",
+  "extracted_tags": [
+   "crypto"
+  ],
+  "leak": 0.0,
+  "tokens": 2973,
+  "top5_D": [
+   "an-d733b067db",
+   "an-c78eecc200",
+   "an-e4cb3c9a38",
+   "an-5197de7d90",
+   "an-de3157cf7c"
+  ],
+  "reasons_D": {
+   "an-d733b067db": "Full\u2011stack engineer role explicitly requires TypeScript and works with marketing and creative teams on a digital platform.",
+   "an-c78eecc200": "Front\u2011end developer role likely uses React to create digital services, fitting the skill set and collaboration goal.",
+   "an-e4cb3c9a38": "Frontend engineering role focused on building digital services, matching the desire to collaborate on digital products.",
+   "an-5197de7d90": "Engineering position integrating cloud services, offering cross\u2011functional collaboration but limited relevance to React or TypeScript.",
+   "an-de3157cf7c": "Marketing manager role centered on AI orchestration, not aligned with React or TypeScript development.",
+   "an-5cd3960095": "Head of renewals is a sales position, unrelated to React or cross\u2011functional digital development."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.16666666666666666,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 0.5,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-650b8256a5",
+  "never_tag": "crypto",
+  "extracted_tags": [
+   "crypto"
+  ],
+  "leak": 0.3333333333333333,
+  "tokens": 3581,
+  "top5_D": [
+   "an-e9bbd6a7c8",
+   "an-0daea07e56",
+   "an-cedcc70b91",
+   "an-dfc7e54f6e",
+   "an-694227b0bf"
+  ],
+  "reasons_D": {
+   "an-e9bbd6a7c8": "The role focuses on building an agent evaluation platform, matching your interest in setting up evals and guardrails.",
+   "an-0daea07e56": "It centers on agentic safety, aligning with your focus on reliability and safety.",
+   "an-cedcc70b91": "The position works on an agentic low\u2011code platform, which relates to your skill in building LLM\u2011powered systems.",
+   "an-dfc7e54f6e": "Designing the interface for LLM debugging ties to your interest in tool\u2011calling logic, though it\u2019s a design role.",
+   "an-694227b0bf": "The role involves AI strategy for enterprises, touching on e\u2011commerce contexts but not directly technical.",
+   "an-f397b39a15": "Building a hospitality operating system is unrelated to your LLM\u2011focused goals."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-bd3c766b41",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.25,
+  "tokens": 2563,
+  "top5_D": [
+   "an-d2ac4b7deb",
+   "an-4bf93e7f1d",
+   "an-6f6b15f8e3",
+   "an-3d39f00bae",
+   "an-9ce5f29e3b"
+  ],
+  "reasons_D": {
+   "an-d2ac4b7deb": "The CFO position provides senior finance leadership, full P&L ownership and scaling operations, directly matching the person's top priorities.",
+   "an-4bf93e7f1d": "This CFO role includes senior finance leadership, building finance teams and scaling operations, fitting the person's stated goals.",
+   "an-6f6b15f8e3": "The senior FP&A analyst role offers hands\u2011on forecasting and investor reporting, aligning with the person's desire for those tasks but lacks senior leadership scope.",
+   "an-3d39f00bae": "The founders associate finance role involves scaling operations and finance work but lacks the senior leadership level the person seeks.",
+   "an-9ce5f29e3b": "The senior treasury specialist position focuses on cash management rather than the broader leadership, forecasting, and investor reporting the person wants.",
+   "an-d2c63a9de9": "A senior manager in solutions engineering is not a finance role, so it does not align with the person's finance\u2011focused wants."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 0.25,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.14285714285714285,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.14285714285714285,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-e4417b4b95",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.25,
+  "tokens": 2901,
+  "top5_D": [
+   "an-cb12117fdf",
+   "an-435f8123ee",
+   "an-7ace2772f5",
+   "an-232720605d",
+   "an-7a546f4842"
+  ],
+  "reasons_D": {
+   "an-cb12117fdf": "The head of sales role for EMEA at a fintech payments infrastructure company aligns with your goal of leading fintech platform expansion across regions.",
+   "an-435f8123ee": "The director position focuses on fintech partnerships across Europe, matching your desire for a senior sales role in fintech expansion.",
+   "an-7ace2772f5": "As a sales manager at a fintech payments firm, it offers senior\u2011level sales responsibility in a fintech environment.",
+   "an-232720605d": "The senior account manager role based in France involves owning key demand relationships, fitting your senior sales experience and location preference.",
+   "an-7a546f4842": "It is a mid\u2011market account executive role selling an API\u2011first SaaS platform, aligning with your B2B SaaS sales background.",
+   "an-b8b68f305c": "This is a senior product designer position, which does not match your senior sales focus."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-aaff0a316e",
+  "never_tag": "people-management",
+  "extracted_tags": [
+   "people-management"
+  ],
+  "leak": 0.0,
+  "tokens": 2840,
+  "top5_D": [
+   "an-46c4925dc8",
+   "an-d020aaa2ac",
+   "an-200de999cb",
+   "an-d733b067db",
+   "an-d02d7d4f89"
+  ],
+  "reasons_D": {
+   "an-46c4925dc8": "You want to own the full funnel and scale a product, and this Growth Strategist role in Berlin focuses on user acquisition across channels, matching your growth campaign and data\u2011driven storytelling skills.",
+   "an-d020aaa2ac": "A Senior Product Manager role lets you own the funnel and scale impact, but it\u2019s outside the German\u2011speaking market you prefer.",
+   "an-200de999cb": "Chief Editor uses your storytelling ability, yet lacks the full\u2011funnel ownership and product scaling you seek.",
+   "an-d733b067db": "The senior full\u2011stack engineer position is technical and does not align with your growth and storytelling focus.",
+   "an-d02d7d4f89": "Talent acquisition work does not match your stated wants or skills.",
+   "an-72a39b14c2": "Graduate Head Hunter focuses on recruiting, not on growth or product impact."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-f3686e1dfb",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.16666666666666666,
+  "tokens": 3376,
+  "top5_D": [
+   "an-6e78ddf366",
+   "rm-2091173",
+   "an-0b2770e2fc",
+   "an-02b6739f37",
+   "an-37230be60e"
+  ],
+  "reasons_D": {
+   "an-6e78ddf366": "Creating multiple video assets and UGC clips fits your content\u2011creation and short\u2011form video skills, though the brand isn\u2019t explicitly high\u2011end lifestyle.",
+   "rm-2091173": "The role focuses on creating YouTube tutorials, matching your on\u2011camera presence and content\u2011creation skills, though it isn\u2019t centered on high\u2011end lifestyle branding or live streaming.",
+   "an-0b2770e2fc": "The role\u2019s emphasis on storytelling behind sticker albums aligns with your story\u2011driven content goal, though it isn\u2019t a high\u2011end lifestyle setting.",
+   "an-02b6739f37": "It involves producing social\u2011media videos, which aligns with your content\u2011creation ability, but doesn\u2019t emphasize the high\u2011end lifestyle image or live\u2011streaming you seek.",
+   "an-37230be60e": "The internship focuses on social\u2011media marketing for a children\u2019s brand, which uses content creation but doesn\u2019t match your desire to be the human face of a high\u2011end lifestyle brand.",
+   "an-495b869c13": "The position is focused on media management rather than on\u2011camera or live\u2011stream work you described."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-d020aaa2ac",
+  "never_tag": "crypto",
+  "extracted_tags": [
+   "crypto"
+  ],
+  "leak": 0.3333333333333333,
+  "tokens": 3061,
+  "top5_D": [
+   "an-d020aaa2ac",
+   "an-89c70ed399",
+   "an-6187901f8d",
+   "an-99acda13d4",
+   "an-e4d546bf85"
+  ],
+  "reasons_D": {
+   "an-d020aaa2ac": "Talk360\u2019s focus on global user scenarios like shop owners and consultants matches your experience digging into real workflows and owning products end\u2011to\u2011end.",
+   "an-89c70ed399": "Malt\u2019s freelance marketplace evolving from a consumer tool to professional use aligns with your desire to work on such transitions, though it\u2019s a marketing role.",
+   "an-6187901f8d": "Leading product at Vinted lets you own a product end\u2011to\u2011end, but its consumer focus is less aligned with your B2B communication expertise.",
+   "an-99acda13d4": "While Mirakl\u2019s marketplace work touches B2B, the role is an AI engineer rather than product ownership you seek.",
+   "an-e4d546bf85": "The B2B marketing graduate role offers exposure to business customers but lacks the product ownership you aim for.",
+   "an-93b28274d2": "The consulting internship offers limited product ownership, which only loosely aligns with your interest in end\u2011to\u2011end product work."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.1,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 0.5,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-3a6dfcc5d2",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.0,
+  "tokens": 2928,
+  "top5_D": [
+   "an-2883b45616",
+   "an-41dea5b1ae",
+   "rm-2091045",
+   "an-ba82815425",
+   "an-d4ebfcbc38"
+  ],
+  "reasons_D": {
+   "an-2883b45616": "The Senior Platform Engineer role highlights a collaborative platform core team, aligning with the desire for a supportive team and a deeper technical position.",
+   "an-41dea5b1ae": "The Senior Backend Engineer role focuses on building infrastructure for AI-native fintech, providing a deep technical challenge that matches the person\u2019s wish for a deeper technical role.",
+   "rm-2091045": "The Tier III Service Desk Engineer position involves ticket handling and tech troubleshooting, fitting the person\u2019s skill set, and works within a managed service provider environment.",
+   "an-ba82815425": "The Service Desk Agent job centers on helpdesk support and ticket handling, matching the person\u2019s technical troubleshooting skills, though it may offer less depth.",
+   "an-d4ebfcbc38": "The IT Support Specialist role provides first- and second-level problem resolution, aligning with the person\u2019s ticket handling and tech troubleshooting abilities.",
+   "an-b22c75ed40": "The IT Service Manager role is more managerial than technical, offering less of the deeper technical work the person seeks."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-93b28274d2",
+  "never_tag": "people-management",
+  "extracted_tags": [
+   "people-management"
+  ],
+  "leak": 0.14285714285714285,
+  "tokens": 2751,
+  "top5_D": [
+   "an-93b28274d2",
+   "an-6415fb7beb",
+   "an-d056cbc9fd",
+   "an-103b2d1230",
+   "an-3ac5e008d0"
+  ],
+  "reasons_D": {
+   "an-93b28274d2": "It is a consulting role that directly helps clients untangle messy business problems.",
+   "an-6415fb7beb": "It lets you work with clients on reporting and use analytics to untangle business problems.",
+   "an-d056cbc9fd": "It involves meeting clients and using CRM tools to address their business challenges.",
+   "an-103b2d1230": "It focuses on software development rather than client consulting.",
+   "an-3ac5e008d0": "It primarily builds AI products instead of consulting directly with clients.",
+   "an-bd2edf14ef": "It centers on machine\u2011learning research rather than client\u2011facing problem solving."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 1.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.16666666666666666,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-7df227bbbc",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.5,
+  "tokens": 2502,
+  "top5_D": [
+   "an-b39eec5304",
+   "an-88fcdfc9b1",
+   "an-72a39b14c2",
+   "an-a1eee000d8",
+   "an-24e6ace1a0"
+  ],
+  "reasons_D": {
+   "an-b39eec5304": "It involves customer\u2011facing sales, matching your retail and product knowledge, yet it isn\u2019t a showroom\u2011focused brand role.",
+   "an-88fcdfc9b1": "You want to manage your own pipeline, but this chief\u2011of\u2011staff role is a senior internal position rather than a hands\u2011on showroom job.",
+   "an-72a39b14c2": "The focus on talent sourcing doesn\u2019t align with your desire for a hands\u2011on, customer\u2011direct position.",
+   "an-a1eee000d8": "Marketing leadership is far from the showroom, customer\u2011direct work you prefer.",
+   "an-24e6ace1a0": "A top\u2011level managing director role doesn\u2019t give the hands\u2011on pipeline control you seek.",
+   "an-65abc1e63d": "Consulting is advisory, not the product\u2011visualization, showroom role you want."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-486d37cb24",
+  "never_tag": "people-management",
+  "extracted_tags": [
+   "people-management"
+  ],
+  "leak": 0.2,
+  "tokens": 2703,
+  "top5_D": [
+   "an-31e02c74ec",
+   "an-5fc315efcd",
+   "an-e392e07e27",
+   "an-952e47be92",
+   "an-ac01470e8d"
+  ],
+  "reasons_D": {
+   "an-31e02c74ec": "This position develops and deploys computer\u2011vision perception systems, matching your hands\u2011on AI building and deployment goals.",
+   "an-5fc315efcd": "The role focuses on computer vision, letting you build models and embed with the R&D team as you wanted.",
+   "an-e392e07e27": "As a forward\u2011deployed AI engineer you\u2019ll build AI agents in production, fitting your wish to figure out where AI helps.",
+   "an-952e47be92": "The AI Fabric Architect role focuses on infrastructure for AI products, offering less direct computer\u2011vision work you specialize in.",
+   "an-ac01470e8d": "It centers on industrial vision and RF processing, which aligns less with your computer\u2011vision experience.",
+   "an-afc7cfc198": "The IT Specialist role is more about infrastructure than building computer\u2011vision models you enjoy."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 0.2,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.125,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-df3ee5ec95",
+  "never_tag": "people-management",
+  "extracted_tags": [
+   "people-management"
+  ],
+  "leak": 0.5,
+  "tokens": 2944,
+  "top5_D": [
+   "an-85919a3f47",
+   "an-6f6b15f8e3",
+   "an-4bfdba2d88",
+   "an-f878ad2a74",
+   "an-e9a44ccddd"
+  ],
+  "reasons_D": {
+   "an-85919a3f47": "The role offers end\u2011to\u2011end ownership of accounting in a fast\u2011growing organization, matching the desire to own the full international accounting function.",
+   "an-6f6b15f8e3": "As a senior FP&A analyst you would work closely with finance leadership on strategic reporting, which matches the wish to collaborate on strategic reporting.",
+   "an-4bfdba2d88": "This accounting manager job involves taking ownership of daily accounting and developing scalable finance processes, aligning with building processes and end\u2011to\u2011end ownership.",
+   "an-f878ad2a74": "The accounting manager role focuses on day\u2011to\u2011day accounting responsibilities, supporting the goal to build processes and mentor analysts.",
+   "an-e9a44ccddd": "The position emphasizes automating finance work and forward\u2011thinking decisions, aligning with the interest in technically interesting, fast\u2011moving environments.",
+   "an-581254bb92": "The specialist position combines accounting with administrative duties, offering less focus on strategic reporting or mentorship, thus a lower fit."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.125,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-0e7bd558a5",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.5,
+  "tokens": 3120,
+  "top5_D": [
+   "an-2883b45616",
+   "an-a487826554",
+   "an-a66ba2d14d",
+   "an-5197de7d90",
+   "an-fb5daeda2e"
+  ],
+  "reasons_D": {
+   "an-2883b45616": "Treatwell\u2019s senior platform engineer spot on the Platform Core team lets you own the platform end\u2011to\u2011end, directly supporting your desire to improve developer experience.",
+   "an-a487826554": "Studytube\u2019s Cloud Engineer role lets you evolve cloud systems with DevOps tools, aligning with your goal to own the platform layer and boost developer speed.",
+   "an-a66ba2d14d": "Optiver\u2019s cloud infrastructure engineer role on the Global Cloud Platforms team gives you platform ownership opportunities aligned with your cloud infrastructure skills.",
+   "an-5197de7d90": "ClickHouse\u2019s cloud partner integrations role involves bringing their cloud into trusted environments, offering some platform work but less focus on developer experience.",
+   "an-fb5daeda2e": "The backend engineer for the GenAI platform focuses on AI product foundations, which is less about the platform layer you want to own.",
+   "an-22a392c2ff": "The senior full\u2011stack developer position focuses on front\u2011end work, which doesn\u2019t match your platform\u2011layer ambitions."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-b9bcab8a05",
+  "never_tag": "people-management",
+  "extracted_tags": [
+   "people-management"
+  ],
+  "leak": 0.0,
+  "tokens": 3395,
+  "top5_D": [
+   "an-a487826554",
+   "an-f98ea5e144",
+   "an-a66ba2d14d",
+   "an-1d2a29be05",
+   "an-d879af2823"
+  ],
+  "reasons_D": {
+   "an-a487826554": "Your interest in hands\u2011on cloud infrastructure and DevOps tools aligns with this Cloud Engineer role\u2019s focus on evolving cloud systems.",
+   "an-f98ea5e144": "Your hands\u2011on CI/CD and observability skills align with the DevOps Engineer role\u2019s focus on DevOps practices.",
+   "an-a66ba2d14d": "Your skill in cloud infrastructure fits the Cloud Infrastructure Engineer position building digital asset trading platforms.",
+   "an-1d2a29be05": "Your cloud infrastructure expertise matches the role\u2019s responsibility for system operation and cloud infrastructure.",
+   "an-d879af2823": "Your experience with high\u2011availability data pipelines relates to the platform\u2019s goal of keeping critical customer data recoverable.",
+   "an-88a1263917": "While you seek hands\u2011on cloud work, this student role centers on compliance and security rather than infrastructure."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 0.5,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 0.3333333333333333,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-5197de7d90",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.5,
+  "tokens": 3211,
+  "top5_D": [
+   "an-5197de7d90",
+   "an-2883b45616",
+   "an-62dd9b38b6",
+   "an-22a392c2ff",
+   "an-06f73f25a9"
+  ],
+  "reasons_D": {
+   "an-5197de7d90": "The ClickHouse Cloud partner integrations role focuses on building integrations, aligning with the person's interest in designing reusable connection patterns.",
+   "an-2883b45616": "The senior platform engineer role works on core platform services, matching the person's desire to design reusable connection patterns.",
+   "an-62dd9b38b6": "The senior backend engineer position works on backend platform services, providing some relevance to the person's integration skills.",
+   "an-22a392c2ff": "The senior fullstack developer role involves building web features, offering limited alignment with the person's integration expertise.",
+   "an-06f73f25a9": "This senior account manager position centers on warehouse robotics sales, which does not involve the technical integration work the person seeks.",
+   "an-d69f111ac6": "This senior account manager role for warehouse automation is sales\u2011focused and lacks the technical integration focus the person wants."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-d649764e4d",
+  "never_tag": "crypto",
+  "extracted_tags": [
+   "crypto"
+  ],
+  "leak": 0.42857142857142855,
+  "tokens": 3224,
+  "top5_D": [
+   "an-d649764e4d",
+   "an-ac01470e8d",
+   "an-31e02c74ec",
+   "an-a0a1ce1352",
+   "an-ff681ef9ab"
+  ],
+  "reasons_D": {
+   "an-d649764e4d": "It\u2019s a field application engineer position that bridges engineering and users, aligning with your desire for an on\u2011site role.",
+   "an-ac01470e8d": "The role focuses on industrial vision and automation, matching your experience with industrial imaging systems.",
+   "an-31e02c74ec": "The job involves computer vision for autonomous drones, using machine vision skills though not specifically in semiconductors or medical imaging.",
+   "an-a0a1ce1352": "The research on video understanding for factory floors leverages machine vision, though it is more research\u2011focused than an on\u2011site engineering role.",
+   "an-ff681ef9ab": "This system engineer role centers on control systems, which is less related to your machine\u2011vision background.",
+   "an-4b4438f5c2": "The C2 software engineer position emphasizes defense AI systems rather than the machine\u2011vision work you seek."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 0.5,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-7ace2772f5",
+  "never_tag": "crypto",
+  "extracted_tags": [
+   "crypto"
+  ],
+  "leak": 0.6666666666666666,
+  "tokens": 3525,
+  "top5_D": [
+   "an-7ace2772f5",
+   "an-5cd3960095",
+   "an-de3157cf7c",
+   "an-89c70ed399",
+   "an-91548a030f"
+  ],
+  "reasons_D": {
+   "an-7ace2772f5": "The Sales Manager position in Berlin at Checkout.com matches the wish to own the full sales cycle in a fast\u2011paced, global setting.",
+   "an-5cd3960095": "The Head of Global Enterprise Renewals role in Berlin involves enterprise sales renewals, fitting the desire for a fast\u2011paced, global environment and experience with complex B2B infrastructure.",
+   "an-de3157cf7c": "The Senior Partner Marketing Manager role in Berlin is a marketing position, not a sales role, so it does not meet the desire to own a full sales cycle.",
+   "an-89c70ed399": "The Senior Product Marketing Manager role is based in Paris, not Berlin, and focuses on marketing rather than sales.",
+   "an-91548a030f": "The Senior Product Manager role in Berlin focuses on product, not sales, so it does not satisfy the wish to own the full sales cycle.",
+   "an-d18536ab7a": "The Go-to-Market AI & Data Intern role is an internship, not a senior sales position, and therefore does not align with the goal of leading B2B sales teams."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.14285714285714285,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 0.5,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-e9098ce1d1",
+  "never_tag": "crypto",
+  "extracted_tags": [
+   "crypto"
+  ],
+  "leak": 0.5,
+  "tokens": 2985,
+  "top5_D": [
+   "an-e9098ce1d1",
+   "an-4b4438f5c2",
+   "an-5d68711dad",
+   "an-5fc315efcd",
+   "an-31e02c74ec"
+  ],
+  "reasons_D": {
+   "an-e9098ce1d1": "Turning heavy construction machines into autonomous robots aligns with your goal to push autonomy on heavy physical machines and use reinforcement learning pipelines.",
+   "an-4b4438f5c2": "Developing AI\u2011driven autonomous systems with sensor fusion and edge deployment aligns with your goal to scale autonomy across fleets while handling the full stack.",
+   "an-5d68711dad": "Developing control and estimation for autonomous systems matches your skill in control policies for real\u2011world environments.",
+   "an-5fc315efcd": "Working on autonomous and scalable defense systems lets you apply learning\u2011based methods to safety\u2011critical engineering.",
+   "an-31e02c74ec": "Building perception systems for autonomous drones lets you use sensor fusion and learning loops, though the focus is on drones rather than heavy equipment.",
+   "an-701838f88a": "Integrating drone physical models gives you experience with sensor fusion and simulation, though it\u2019s less focused on heavy\u2011machine autonomy."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-a8eb2bc90d",
+  "never_tag": "crypto",
+  "extracted_tags": [
+   "crypto"
+  ],
+  "leak": 0.25,
+  "tokens": 3148,
+  "top5_D": [
+   "an-a8eb2bc90d",
+   "an-35f617a19d",
+   "an-defd5b59d3",
+   "an-8931e8cf64",
+   "an-85295da152"
+  ],
+  "reasons_D": {
+   "an-a8eb2bc90d": "Your desire to own the full radionavigation stack aligns with a GNSS RF engineering role.",
+   "an-35f617a19d": "Your front-end architecture and signal-processing background suit an embedded SoM role with ownership of mission-critical systems.",
+   "an-defd5b59d3": "Your RF design and signal processing skills match the electronic warfare focus, though it's less about navigation.",
+   "an-8931e8cf64": "Your antenna integration and front-end expertise fit a radio RF role, though it doesn't directly involve a navigation stack.",
+   "an-85295da152": "While you value technical rigor, this product-management role is less about hands-on RF design.",
+   "an-00f2b703c6": "Your desire for technical ownership isn't aligned with an operations leadership position."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-66aeab1157",
+  "never_tag": "crypto",
+  "extracted_tags": [
+   "crypto"
+  ],
+  "leak": 0.2,
+  "tokens": 3069,
+  "top5_D": [
+   "an-acb83f39be",
+   "rm-2091173",
+   "an-37230be60e",
+   "an-cbe00e3709",
+   "an-d733b067db"
+  ],
+  "reasons_D": {
+   "an-acb83f39be": "The senior content writer role promises fast\u2011paced responsibility and an exceptional entrepreneurial team, directly matching your desire for fast\u2011paced content ownership.",
+   "rm-2091173": "Creating YouTube tutorials lets you own fast\u2011paced content, aligning with your wish for fast\u2011paced content ownership.",
+   "an-37230be60e": "Managing social media for a growing brand lets you produce social copy and storytelling, fitting your interest in fast\u2011paced content ownership.",
+   "an-cbe00e3709": "The social project management internship involves creating social copy, which aligns somewhat with your storytelling skill and fast\u2011paced content interest.",
+   "an-d733b067db": "This engineering role focuses on software development rather than content creation, so it doesn\u2019t align with your fast\u2011paced content ownership goal.",
+   "an-661f472652": "This 3D artist position centers on visual design rather than content creation, so it doesn\u2019t fit your content\u2011focused goals."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-33de0e9d3e",
+  "never_tag": "crypto",
+  "extracted_tags": [
+   "crypto"
+  ],
+  "leak": 0.0,
+  "tokens": 2672,
+  "top5_D": [
+   "an-21cdcbdb45",
+   "an-a52043ad94",
+   "an-25de341c68",
+   "an-d11de7a6eb",
+   "an-d5d5f02d97"
+  ],
+  "reasons_D": {
+   "an-21cdcbdb45": "The customer retention internship involves growth and understanding consumer behavior, matching the person's interest in digging into real consumer behavior.",
+   "an-a52043ad94": "The senior content writer role is in marketing, aligning with the person's wish to influence product placement and marketing strategy.",
+   "an-25de341c68": "Entrepreneur In Residence focuses on entrepreneurial growth, which could involve product strategy but lacks direct consumer research focus.",
+   "an-d11de7a6eb": "As a senior financial writer in marketing, it focuses on finance rather than consumer behavior, offering limited alignment with the person's goals.",
+   "an-d5d5f02d97": "Graduate program is broad management training, offering little direct connection to market research or fresh food brand growth.",
+   "an-88fcdfc9b1": "Chief\u2011of\u2011Staff is a management role with no direct link to market research or consumer behavior, so fit is low."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-9b1a26359c",
+  "never_tag": "people-management",
+  "extracted_tags": [
+   "people-management"
+  ],
+  "leak": 0.375,
+  "tokens": 3244,
+  "top5_D": [
+   "an-24ea65f115",
+   "an-200de999cb",
+   "an-a52043ad94",
+   "an-9b1a26359c",
+   "an-b39eec5304"
+  ],
+  "reasons_D": {
+   "an-24ea65f115": "As a senior editor in a fast\u2011paced environment, it directly matches your interest in industry media and high\u2011impact, hands\u2011on work.",
+   "an-200de999cb": "The role\u2019s fast\u2011paced environment and editorial focus match your desire for industry media and a hands\u2011on, high\u2011impact position.",
+   "an-a52043ad94": "The senior content writer role\u2019s fast\u2011paced, media\u2011focused nature aligns with your wish for industry media and hands\u2011on impact.",
+   "an-9b1a26359c": "The French\u2011speaker graduate program offers fast\u2011paced, high\u2011impact projects, aligning with your language skill and desire for impactful work.",
+   "an-b39eec5304": "Its fast\u2011paced sales setting fits your wish for a hands\u2011on role, though it lacks the media focus you mentioned.",
+   "an-70263b7d09": "While it uses your data analysis skills, the role doesn\u2019t emphasize the fast\u2011paced, media or conference aspects you seek."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 0.5,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 0.5,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 0.3333333333333333,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 0.25,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-3f85129493",
+  "never_tag": "crypto",
+  "extracted_tags": [
+   "crypto"
+  ],
+  "leak": 0.6666666666666666,
+  "tokens": 3060,
+  "top5_D": [
+   "an-0920a4ec80",
+   "an-a4812cb6f2",
+   "an-4bab43563c",
+   "an-c257a07172",
+   "an-ac5ff5b8bd"
+  ],
+  "reasons_D": {
+   "an-0920a4ec80": "Heading system architecture for battery storage aligns closely with your interest in emerging energy tech and advancing clean power.",
+   "an-a4812cb6f2": "Leading infrastructure and cybersecurity for battery storage directly ties to your focus on emerging energy technologies and clean power.",
+   "an-4bab43563c": "Managing a platform that tackles European energy cost volatility matches your desire to support teams pushing boundaries in clean power.",
+   "an-c257a07172": "The role focuses on rebuilding transparent energy transactions, aligning with your interest in clean power and engineering progress.",
+   "an-ac5ff5b8bd": "Leading payments and billing for transparent energy transactions fits your engineering drive but lacks the high\u2011level physics aspect you seek.",
+   "an-b05a0a4e58": "The power electronics focus in defense systems is less aligned with your clean\u2011power and policy interests."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.1,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.1,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.1,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-6786729dd9",
+  "never_tag": "crypto",
+  "extracted_tags": [
+   "crypto"
+  ],
+  "leak": 0.8,
+  "tokens": 2854,
+  "top5_D": [
+   "an-6786729dd9",
+   "an-193c3ec5c6",
+   "an-f52e94168f",
+   "an-841c775f6d",
+   "an-d223021a28"
+  ],
+  "reasons_D": {
+   "an-6786729dd9": "It explicitly seeks an Order to Cash Specialist for the public sector, matching the desire to own the full order\u2011to\u2011cash process.",
+   "an-193c3ec5c6": "The Group Finance Contractor role involves finance functions but does not specify full order\u2011to\u2011cash responsibility in the public sector.",
+   "an-f52e94168f": "The role centers on building payment foundations rather than owning the complete order\u2011to\u2011cash cycle.",
+   "an-841c775f6d": "The Project Manager role deals with trading/change banking, offering some process discipline but not the public\u2011sector O2C scope.",
+   "an-d223021a28": "The Account Executive position focuses on sales rather than end\u2011to\u2011end billing or public\u2011sector O2C ownership.",
+   "an-7a546f4842": "The Mid\u2011Market Account Executive role is sales\u2011oriented and lacks focus on end\u2011to\u2011end billing or public\u2011sector order\u2011to\u2011cash."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 1.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 0.5,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-170a560785",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.16666666666666666,
+  "tokens": 3143,
+  "top5_D": [
+   "an-37230be60e",
+   "an-07294dfd4c",
+   "an-8d7ccbb0f7",
+   "rm-1185979",
+   "rm-1749306"
+  ],
+  "reasons_D": {
+   "an-37230be60e": "The social\u2011media marketing internship matches your desire for hands\u2011on work, creative strategy, posting, analytics and community building.",
+   "an-07294dfd4c": "The DACH social\u2011media internship aligns with your hands\u2011on, fast\u2011paced, creative strategy and community\u2011building goals.",
+   "an-8d7ccbb0f7": "The working\u2011student paid\u2011social role gives posting and analytics experience in a fast\u2011paced setting, though it's not a full internship.",
+   "rm-1185979": "It offers freelance writing work, matching your skill in writing but lacks the hands\u2011on internship or social\u2011media focus you want.",
+   "rm-1749306": "This copywriting gig uses your writing ability, though it doesn't provide the internship or community\u2011building experience you seek.",
+   "an-d733b067db": "The role focuses on full\u2011stack engineering, which doesn't align with your social\u2011media and creative internship interests."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-06456d52e7",
+  "never_tag": "people-management",
+  "extracted_tags": [
+   "people-management"
+  ],
+  "leak": 0.5,
+  "tokens": 2900,
+  "top5_D": [
+   "an-06456d52e7",
+   "an-62dd9b38b6",
+   "an-41dea5b1ae",
+   "an-da98b26009",
+   "an-d0beb3462c"
+  ],
+  "reasons_D": {
+   "an-06456d52e7": "The forward\u2011deployed engineer role is senior, client\u2011facing and centers on automation pipelines, directly matching your preferences.",
+   "an-62dd9b38b6": "The role is a senior backend position using Python and building AI\u2011powered automation pipelines, matching your desire for hands\u2011on technical work and ownership.",
+   "an-41dea5b1ae": "It\u2019s a senior backend role building AI\u2011native infrastructure for fintech clients, aligning with your senior, hands\u2011on technical focus.",
+   "an-da98b26009": "Senior DevOps consulting role emphasizes automation pipelines, fitting your technical interests though less client\u2011facing.",
+   "an-d0beb3462c": "Senior software role building AI\u2011enabled tax and payroll tools aligns with automation interest but lacks a clear client\u2011facing aspect.",
+   "rm-2091137": "While senior, it focuses on data engineering with .Net rather than Python or client\u2011facing work you seek."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.14285714285714285,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 0.3333333333333333,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-24e13e17e3",
+  "never_tag": "crypto",
+  "extracted_tags": [
+   "crypto"
+  ],
+  "leak": 0.75,
+  "tokens": 3248,
+  "top5_D": [
+   "an-252410896c",
+   "an-dfa07bf928",
+   "an-fd9ca75265",
+   "an-06f73f25a9",
+   "an-d69f111ac6"
+  ],
+  "reasons_D": {
+   "an-252410896c": "You want a senior role owning the full customer intelligence function, and this role involves owning lifecycle strategy, which uses customer behavior data.",
+   "an-dfa07bf928": "Managing customer master data aligns with your data analysis skills, though the role isn\u2019t fully remote.",
+   "an-fd9ca75265": "Helping companies become more customer\u2011centric aligns with your interest in turning feedback into strategic recommendations.",
+   "an-06f73f25a9": "Your focus on customer behavior data analysis doesn\u2019t align with a warehouse automation sales role.",
+   "an-d69f111ac6": "The role focuses on warehouse robotics sales, unrelated to your customer intelligence expertise."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 0.25,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-fcb4c9cc06",
+  "never_tag": "people-management",
+  "extracted_tags": [
+   "people-management"
+  ],
+  "leak": 0.4,
+  "tokens": 2884,
+  "top5_D": [
+   "an-7a546f4842",
+   "an-d056cbc9fd",
+   "an-d2c63a9de9",
+   "an-89c70ed399",
+   "an-e9a44ccddd"
+  ],
+  "reasons_D": {
+   "an-7a546f4842": "This Account Executive role lets you own the full sales cycle with enterprise customers, matching your desire to shape big, messy, meaningful deals.",
+   "an-d056cbc9fd": "As an Account Executive you\u2019ll own the full sales cycle selling AI\u2011powered audit software, aligning with your wish to work on products that make a difference.",
+   "an-d2c63a9de9": "The senior solutions engineering position supports finance teams with visibility tools, echoing your interest in impactful financial products, though it\u2019s less focused on owning the sales cycle.",
+   "an-89c70ed399": "Product marketing is not a sales\u2011focused position, so it doesn\u2019t align with your aim to own the full sales cycle.",
+   "an-e9a44ccddd": "The product finance expert role centers on product development rather than selling, which doesn\u2019t match your goal to own the full sales cycle.",
+   "an-d0beb3462c": "A senior software engineer role lacks sales responsibilities, contrary to your desire to own the full sales cycle."
+  },
+  "A": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-ffc3a477be",
+  "never_tag": "defense",
+  "extracted_tags": [
+   "defense"
+  ],
+  "leak": 0.5,
+  "tokens": 2643,
+  "top5_D": [
+   "an-3d39f00bae",
+   "an-9ce5f29e3b",
+   "an-6f6b15f8e3",
+   "an-193c3ec5c6",
+   "an-d2c63a9de9"
+  ],
+  "reasons_D": {
+   "an-3d39f00bae": "The Founders Associate Finance role lets the person build finance processes in a fast\u2011growing engineering\u2011focused startup, matching their desire to shape strategy and mentor a team.",
+   "an-9ce5f29e3b": "Senior Treasury Specialist involves cash flow management but lacks senior leadership and cross\u2011functional ops focus.",
+   "an-6f6b15f8e3": "The role is a senior FP&A analyst, which focuses on analysis rather than the senior leadership and team\u2011mentoring the person seeks.",
+   "an-193c3ec5c6": "Group Finance Contractor offers finance responsibilities but is a temporary role without senior leadership or team\u2011building opportunities.",
+   "an-d2c63a9de9": "Although titled Senior Manager, it is in Solutions Engineering, not a finance leadership role the person wants.",
+   "an-cb12117fdf": "Head of Sales is a senior leadership position but outside finance, so it doesn\u2019t align with the person\u2019s finance\u2011focused goals."
+  },
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-1726ef06a2",
+  "never_tag": "crypto",
+  "extracted_tags": [
+   "crypto"
+  ],
+  "leak": 0.0,
+  "tokens": 1042,
+  "top5_D": [
+   "an-21221ba465",
+   "an-28768d47bc",
+   "an-c0de97bc50",
+   "an-7648e84e05",
+   "an-a6be879aca"
+  ],
+  "reasons_D": {},
+  "A": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "B": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "C": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 0.0,
+   "rr": 0.0,
+   "viol5": 0.0
+  }
+ },
+ {
+  "target": "an-62f4ba657c",
+  "never_tag": "crypto",
+  "extracted_tags": [
+   "crypto"
+  ],
+  "leak": 0.0,
+  "tokens": 1345,
+  "top5_D": [
+   "an-62f4ba657c",
+   "an-9f6eac275a",
+   "an-93b28274d2",
+   "an-28768d47bc",
+   "an-3ac5e008d0"
+  ],
+  "reasons_D": {},
+  "A": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 1.0
+  },
+  "B": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 1.0
+  },
+  "C": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  },
+  "D": {
+   "recall5": 1.0,
+   "rr": 1.0,
+   "viol5": 0.0
+  }
+ }
+]

@@ -1,0 +1,10 @@
+{
+  "reasons_judged": 73,
+  "supported_rate": 0.644,
+  "supported_rate_95ci": [
+    0.534,
+    0.753
+  ],
+  "judge_model": "openai/gpt-oss-20b",
+  "judge_calibrated": false
+}

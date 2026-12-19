@@ -1,0 +1,50 @@
+{
+  "dataset": "cnamuangtoun/resume-job-description-fit (test)",
+  "label_provenance": "undocumented (no dataset card)",
+  "job_descriptions": 28,
+  "pairs": 891,
+  "variants": {
+    "bm25": {
+      "ndcg@5": 0.654,
+      "ndcg@5_95ci": [
+        0.552,
+        0.753
+      ],
+      "auc": 0.617
+    },
+    "emb_plain": {
+      "ndcg@5": 0.754,
+      "ndcg@5_95ci": [
+        0.678,
+        0.823
+      ],
+      "auc": 0.698
+    },
+    "emb_chunked": {
+      "ndcg@5": 0.769,
+      "ndcg@5_95ci": [
+        0.679,
+        0.854
+      ],
+      "auc": 0.731
+    },
+    "hybrid": {
+      "ndcg@5": 0.73,
+      "ndcg@5_95ci": [
+        0.633,
+        0.819
+      ],
+      "auc": 0.695
+    }
+  },
+  "llm_rerank_subset": {
+    "job_descriptions": 20,
+    "emb_chunked_ndcg@5": 0.806,
+    "llm_rerank_ndcg@5": 0.831,
+    "delta_95ci": [
+      -0.025,
+      0.073
+    ],
+    "tokens_per_role": 2644
+  }
+}
