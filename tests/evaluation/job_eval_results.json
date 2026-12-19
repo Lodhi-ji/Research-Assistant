@@ -1,0 +1,12 @@
+{
+  "baseline": {
+    "precision_at_3": 0.556,
+    "recall_at_5": 0.889,
+    "violation_rate": 0.667
+  },
+  "pipeline": {
+    "precision_at_3": 0.722,
+    "recall_at_5": 0.944,
+    "violation_rate": 0.0
+  }
+}
