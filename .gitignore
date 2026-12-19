@@ -78,3 +78,5 @@ app/jobs/data/jobs_live.json
 # eval artefacts containing third-party posting text (kept local)
 evals/results/faithfulness_judge.json
 evals/results/faithfulness_labels_todo.csv
+
+server.log

@@ -1,0 +1,20 @@
+services:
+  api:
+    build: .
+    env_file: .env            # GROQ_API_KEY, TAVILY_API_KEY, ...
+    environment:
+      CHROMA_PERSIST_DIR: /data/chroma
+      JOBS_SOURCE: live
+    command: sh -c "python -m app.jobs.ingest; uvicorn app.main:app --host 0.0.0.0 --port 8000"
+    ports: ["8000:8000"]
+    volumes: ["chroma-data:/data/chroma"]
+    restart: unless-stopped
+  ui:
+    build: .
+    command: streamlit run frontend/app.py --server.port 8501 --server.address 0.0.0.0
+    environment:
+      API_BASE_URL: http://api:8000
+    ports: ["8501:8501"]
+    depends_on: [api]
+volumes:
+  chroma-data:
